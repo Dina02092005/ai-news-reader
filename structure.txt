@@ -1,0 +1,9 @@
+ai-news-reader/
+├── server.js
+├── .env
+├── public/
+│   ├── index.html
+│   └── style.css
+└── package.json
+
+
